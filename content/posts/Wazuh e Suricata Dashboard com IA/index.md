@@ -8,8 +8,6 @@ categories: ["Segurança da Informação", "Infraestrutura"]
 summary: "Como integrar Wazuh e Suricata em um dashboard interativo com Inteligência Artificial para detectar e mitigar ameaças automaticamente."
 ---
 
-# Dashboard Wazuh e Suricata com IA
-
 !![Image Description](Pasted%20image%2020260512102348.png)
 
 > ✍️ Eleve a segurança da sua infraestrutura combinando detecção de intrusão, análise de logs e Inteligência Artificial em um painel unificado.
