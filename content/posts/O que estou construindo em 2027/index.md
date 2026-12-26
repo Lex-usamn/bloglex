@@ -12,7 +12,9 @@ categories:
 summary: ImobAgent, Serviços de TI recorrentes e Lilyth — as frentes que vou construir em 2027
 ---
 
-Sou o Lex. Trabalho com infraestrutura, automação e IA aplicada — de dia, cuido da operação de TI de uma rede de supermercados; fora dela, construo produtos próprios.
+Hey, what's up? Lex-Usamn aqui!
+
+Trabalho com infraestrutura, automação e IA aplicada — de dia, cuido da operação de TI de uma rede de supermercados; fora dela, construo produtos próprios.
 
 Em 2027, três frentes:
 
