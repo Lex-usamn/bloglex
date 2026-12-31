@@ -9,6 +9,9 @@ tags:
   - IA
 categories:
   - Projetos Pessoais
+slug: a-lilyth-aprendeu-a-lancar-minhas-compras-sozinha-quase
+aliases:
+  - /posts/a-lilyth-aprendeu-a-lançar-minhas-compras-sozinha--quase/
 summary: Os bastidores de como a Lilyth captura compras aprovadas no cartão e por que a confirmação humana continua no meio do caminho
 ---
 
