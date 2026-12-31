@@ -1,6 +1,6 @@
 ---
 title: A Lilyth aprendeu a lançar minhas compras sozinha — quase
-date: 2026-12-31T05:30:00-03:00
+date: 2026-12-31T05:20:00-03:00
 draft: false
 author: Lex Usamn
 tags:
